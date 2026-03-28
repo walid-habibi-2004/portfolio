@@ -1,0 +1,126 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "education": "Education",
+    "certifications": "Certifications",
+    "contact": "Contact",
+    "themeDark": "Switch to dark mode",
+    "themeLight": "Switch to light mode"
+  },
+  "hero": {
+    "name": "Walid Habibi",
+    "title": "Full Stack Web Developer",
+    "intro": "Passionate about creating innovative web solutions with modern technologies",
+    "viewProjects": "View Projects",
+    "contactMe": "Contact Me"
+  },
+  "about": {
+    "title": "About Me",
+    "description": "I'm a Full Stack Web Developer with expertise in both front-end and back-end development. I specialize in building responsive web applications, integrating APIs, and creating seamless user experiences. Currently, I'm enhancing my skills through an AI Full Stack Developer Bootcamp, focusing on cutting-edge technologies and best practices."
+  },
+  "skills": {
+    "title": "Skills",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "programming": "Programming",
+    "other": "Other"
+  },
+  "experience": {
+    "title": "Experience",
+    "frontendDeveloper": {
+      "title": "Front-End Developer",
+      "company": "Flight Project",
+      "period": "2025–present",
+      "description": "Developed React interface for round-trip flight results with API integration using Mystifly"
+    },
+    "fullStackApp": {
+      "title": "Full Stack App",
+      "company": "Robotics Academy",
+      "period": "2025",
+      "description": "Built certificate management platform"
+    },
+    "showcaseWebsite": {
+      "title": "Showcase Website",
+      "company": "The Leader",
+      "period": "2024",
+      "description": "Created professional showcase website"
+    },
+    "photographer": {
+      "title": "Photographer",
+      "company": "Cultural Club ISGI",
+      "period": "2023–2025",
+      "description": "Documented cultural events and activities"
+    },
+    "ambassador": {
+      "title": "Ambassador",
+      "company": "OFPPT Khouribga",
+      "period": "2023–2025",
+      "description": "Represented and promoted OFPPT programs"
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "flight": {
+      "title": "Flight Search Interface",
+      "description": "Responsive React interface displaying round-trip flight results with Mystifly API integration."
+    },
+    "robotics": {
+      "title": "Robotics Academy Platform",
+      "description": "Full stack certificate management platform for a robotics academy, built with modern web technologies."
+    },
+    "leader": {
+      "title": "The Leader Showcase Site",
+      "description": "Professional showcase website focused on clean layout, performance, and accessibility."
+    },
+    "demo": "Live Demo"
+  },
+  "education": {
+    "title": "Education",
+    "bootcamp": {
+      "degree": "AI Full Stack Developer Bootcamp",
+      "school": "Geeks Institute",
+      "period": "2026–present"
+    },
+    "fullStack": {
+      "degree": "Digital Development Full Stack",
+      "school": "OFPPT ISGI",
+      "period": "2023–2025"
+    },
+    "innovation": {
+      "degree": "Innovation & Entrepreneurship Program",
+      "school": "OFPPT UM6P",
+      "period": "2023–2025"
+    },
+    "baccalaureate": {
+      "degree": "Baccalaureate in Physical Sciences",
+      "period": "2023"
+    }
+  },
+  "certifications": {
+    "title": "Certifications",
+    "fiit": "FIIT Junior Tech-57 (2025)",
+    "edukathon": "Edukathon (2024)",
+    "hultPrize": "Hult Prize OFPPT (2024)",
+    "cisco": {
+      "title": "Cisco",
+      "hardware": "Computer Hardware Basics",
+      "cybersecurity": "Introduction to Cybersecurity",
+      "python": "Python Essentials 1"
+    }
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "I'm always open to discussing new projects and opportunities",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent successfully!",
+    "error": "Failed to send message. Please try again."
+  }
+}

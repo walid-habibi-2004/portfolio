@@ -1,0 +1,139 @@
+.experience {
+  background-color: var(--bg-secondary);
+}
+
+.experience-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.experience-item {
+  background-color: var(--bg-primary);
+  padding: 2rem;
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  box-shadow: 0 8px 24px var(--shadow);
+}
+
+.experience-item:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 16px 40px var(--shadow);
+  border-color: var(--accent-blue-light);
+}
+
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+}
+
+.experience-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  flex: 1 1 12rem;
+  min-width: 0;
+  line-height: 1.25;
+}
+
+.experience-period {
+  color: var(--accent-blue);
+  font-weight: 600;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+  text-align: right;
+}
+
+.experience-company {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--accent-blue);
+  margin-bottom: 0.75rem;
+}
+
+.experience-description {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+@media (max-width: 1024px) {
+  .experience-list {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 42rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .experience-list {
+    gap: 1.35rem;
+  }
+
+  .experience-item {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .experience-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+  }
+
+  .experience-title {
+    font-size: 1.25rem;
+    flex: none;
+  }
+
+  .experience-period {
+    white-space: normal;
+    text-align: left;
+    font-size: 0.85rem;
+    line-height: 1.4;
+  }
+
+  .experience-company {
+    font-size: 1rem;
+  }
+
+  .experience-description {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .experience-list {
+    gap: 1.15rem;
+  }
+
+  .experience-item {
+    padding: 1.2rem 1rem;
+    border-radius: 12px;
+  }
+
+  .experience-title {
+    font-size: 1.1rem;
+  }
+
+  .experience-item:hover {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .experience-item {
+    transition: box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+
+  .experience-item:hover {
+    transform: none;
+  }
+}

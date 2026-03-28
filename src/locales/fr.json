@@ -1,0 +1,126 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "skills": "Compétences",
+    "projects": "Projets",
+    "experience": "Expérience",
+    "education": "Formation",
+    "certifications": "Certifications",
+    "contact": "Contact",
+    "themeDark": "Passer en mode sombre",
+    "themeLight": "Passer en mode clair"
+  },
+  "hero": {
+    "name": "Walid Habibi",
+    "title": "Développeur Web Full Stack",
+    "intro": "Passionné par la création de solutions web innovantes avec des technologies modernes",
+    "viewProjects": "Voir les Projets",
+    "contactMe": "Me Contacter"
+  },
+  "about": {
+    "title": "À propos de moi",
+    "description": "Je suis un développeur web Full Stack avec une expertise en développement front-end et back-end. Je me spécialise dans la création d'applications web réactives, l'intégration d'API et la création d'expériences utilisateur fluides. Actuellement, j'améliore mes compétences grâce à un Bootcamp de Développeur Full Stack IA, en me concentrant sur les technologies de pointe et les meilleures pratiques."
+  },
+  "skills": {
+    "title": "Compétences",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "programming": "Programmation",
+    "other": "Autres"
+  },
+  "experience": {
+    "title": "Expérience",
+    "frontendDeveloper": {
+      "title": "Développeur Front-End",
+      "company": "Flight Project",
+      "period": "2025–présent",
+      "description": "Développement d'interface React pour les résultats de vols aller-retour avec intégration API utilisant Mystifly"
+    },
+    "fullStackApp": {
+      "title": "Application Full Stack",
+      "company": "Robotics Academy",
+      "period": "2025",
+      "description": "Création d'une plateforme de gestion de certificats"
+    },
+    "showcaseWebsite": {
+      "title": "Site Web de Présentation",
+      "company": "The Leader",
+      "period": "2024",
+      "description": "Création d'un site web professionnel de présentation"
+    },
+    "photographer": {
+      "title": "Photographe",
+      "company": "Club Culturel ISGI",
+      "period": "2023–2025",
+      "description": "Documentation d'événements et d'activités culturelles"
+    },
+    "ambassador": {
+      "title": "Ambassadeur",
+      "company": "OFPPT Khouribga",
+      "period": "2023–2025",
+      "description": "Représentation et promotion des programmes OFPPT"
+    }
+  },
+  "projects": {
+    "title": "Projets",
+    "flight": {
+      "title": "Interface de Recherche de Vols",
+      "description": "Interface React responsive affichant les résultats de vols aller-retour avec intégration de l'API Mystifly."
+    },
+    "robotics": {
+      "title": "Plateforme Robotics Academy",
+      "description": "Plateforme full stack de gestion de certificats pour une académie de robotique, construite avec des technologies web modernes."
+    },
+    "leader": {
+      "title": "Site Vitrine The Leader",
+      "description": "Site vitrine professionnel axé sur une mise en page soignée, la performance et l'accessibilité."
+    },
+    "demo": "Démo en ligne"
+  },
+  "education": {
+    "title": "Formation",
+    "bootcamp": {
+      "degree": "Bootcamp Développeur Full Stack IA",
+      "school": "Geeks Institute",
+      "period": "2026–présent"
+    },
+    "fullStack": {
+      "degree": "Développement Numérique Full Stack",
+      "school": "OFPPT ISGI",
+      "period": "2023–2025"
+    },
+    "innovation": {
+      "degree": "Programme Innovation & Entrepreneuriat",
+      "school": "OFPPT UM6P",
+      "period": "2023–2025"
+    },
+    "baccalaureate": {
+      "degree": "Baccalauréat en Sciences Physiques",
+      "period": "2023"
+    }
+  },
+  "certifications": {
+    "title": "Certifications",
+    "fiit": "FIIT Junior Tech-57 (2025)",
+    "edukathon": "Edukathon (2024)",
+    "hultPrize": "Hult Prize OFPPT (2024)",
+    "cisco": {
+      "title": "Cisco",
+      "hardware": "Bases du Matériel Informatique",
+      "cybersecurity": "Introduction à la Cybersécurité",
+      "python": "Python Essentials 1"
+    }
+  },
+  "contact": {
+    "title": "Contactez-moi",
+    "subtitle": "Je suis toujours ouvert à discuter de nouveaux projets et opportunités",
+    "name": "Nom",
+    "email": "Email",
+    "message": "Message",
+    "send": "Envoyer le Message",
+    "sending": "Envoi en cours...",
+    "success": "Message envoyé avec succès !",
+    "error": "Échec de l'envoi du message. Veuillez réessayer."
+  }
+}
