@@ -122,5 +122,17 @@
     "sending": "Envoi en cours...",
     "success": "Message envoyé avec succès !",
     "error": "Échec de l'envoi du message. Veuillez réessayer."
+  },
+  "footer": {
+    "tagline": "Ouvert aux collaborations, missions freelance et opportunités en CDI.",
+    "connect": "Réseaux",
+    "backToTop": "Haut de page",
+    "copyright": "© {{year}} Walid Habibi. Tous droits réservés.",
+    "social": {
+      "github": "Profil GitHub",
+      "linkedin": "Profil LinkedIn",
+      "instagram": "Profil Instagram",
+      "facebook": "Profil Facebook"
+    }
   }
 }

@@ -10,6 +10,7 @@ import Experience from './components/Experience'
 import Education from './components/Education'
 import Certifications from './components/Certifications'
 import Contact from './components/Contact'
+import Footer from './components/Footer'
 import './App.css'
 
 function AppContent() {
@@ -33,6 +34,7 @@ function AppContent() {
       <Education />
       <Certifications />
       <Contact />
+      <Footer />
     </div>
   )
 }

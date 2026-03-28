@@ -122,5 +122,17 @@
     "sending": "Sending...",
     "success": "Message sent successfully!",
     "error": "Failed to send message. Please try again."
+  },
+  "footer": {
+    "tagline": "Open to collaborations, freelance work, and full-time opportunities.",
+    "connect": "Connect",
+    "backToTop": "Back to top",
+    "copyright": "© {{year}} Walid Habibi. All rights reserved.",
+    "social": {
+      "github": "GitHub profile",
+      "linkedin": "LinkedIn profile",
+      "instagram": "Instagram profile",
+      "facebook": "Facebook profile"
+    }
   }
 }

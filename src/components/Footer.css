@@ -1,0 +1,219 @@
+.footer {
+  background: linear-gradient(
+    180deg,
+    var(--bg-primary) 0%,
+    var(--bg-secondary) 45%
+  );
+  border-top: 1px solid var(--border-color);
+  padding: 3rem 0 2rem;
+  margin-top: 0;
+}
+
+.footer-inner {
+  max-width: 1200px;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 2rem 2.5rem;
+  padding-bottom: 2rem;
+}
+
+.footer-brand {
+  min-width: 0;
+}
+
+.footer-name {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: 0.02em;
+  margin-bottom: 0.25rem;
+}
+
+.footer-role {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--accent-blue);
+  margin-bottom: 0.75rem;
+}
+
+.footer-tagline {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  max-width: 22rem;
+}
+
+.footer-connect-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.footer-social {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 12px;
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.footer-social-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  stroke: currentColor;
+  fill: none;
+}
+
+.footer-social-link:hover {
+  color: var(--icon-accent);
+  border-color: var(--accent-blue-light);
+  background-color: var(--bg-secondary);
+  box-shadow: 0 6px 20px var(--shadow);
+}
+
+.footer-social-link:focus-visible {
+  outline: 2px solid var(--accent-blue);
+  outline-offset: 3px;
+}
+
+.footer-back-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-primary);
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    transform 0.2s ease;
+  white-space: nowrap;
+  align-self: start;
+  justify-self: end;
+}
+
+.footer-back-top-icon {
+  width: 1.1rem;
+  height: 1.1rem;
+  stroke: currentColor;
+  fill: none;
+}
+
+.footer-back-top:hover {
+  color: var(--icon-accent);
+  border-color: var(--accent-blue-light);
+  background-color: var(--bg-secondary);
+}
+
+.footer-back-top:focus-visible {
+  outline: 2px solid var(--accent-blue);
+  outline-offset: 3px;
+}
+
+.footer-bottom {
+  border-top: 1px solid var(--border-color);
+  padding-top: 1.5rem;
+  text-align: center;
+}
+
+.footer-copyright {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      'brand brand'
+      'connect back';
+  }
+
+  .footer-brand {
+    grid-area: brand;
+  }
+
+  .footer-connect {
+    grid-area: connect;
+  }
+
+  .footer-back-top {
+    grid-area: back;
+    justify-self: end;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer {
+    padding: 2.25rem 0 1.5rem;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr;
+    grid-template-areas: none;
+    gap: 1.75rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .footer-brand,
+  .footer-connect,
+  .footer-back-top {
+    grid-area: auto;
+  }
+
+  .footer-back-top {
+    justify-self: stretch;
+    justify-content: center;
+  }
+
+  .footer-tagline {
+    max-width: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-social-link:hover,
+  .footer-back-top:hover {
+    transform: none;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .footer-social-link:hover {
+    transform: translateY(-2px);
+  }
+}
